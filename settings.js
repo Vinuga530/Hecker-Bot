@@ -1,0 +1,35 @@
+require('dotenv').config();
+
+const settings = {
+  packname: 'Hecker',
+  author: process.env.BOT_AUTHOR || '',
+  botName: 'Hecker',
+  botOwner: process.env.BOT_OWNER || '',
+  ownerNumber: process.env.OWNER_NUMBER || '',
+  giphyApiKey: process.env.GIPHY_API_KEY || '',
+  tenorApiKey: process.env.TENOR_API_KEY || '',
+  newsApiKey: process.env.NEWS_API_KEY || '',
+  openWeatherApiKey: process.env.OPENWEATHER_API_KEY || '',
+  telegramBotToken: process.env.TELEGRAM_BOT_TOKEN || '',
+  shizoApiKey: process.env.SHIZO_API_KEY || '',
+  reminiApiKey: process.env.REMINI_API_KEY || '',
+  piesApiKey: process.env.PIES_API_KEY || '',
+  botWebsiteUrl: process.env.BOT_WEBSITE_URL || '',
+  botGithubUrl: process.env.BOT_GITHUB_URL || '',
+  channelLink: process.env.CHANNEL_LINK || '',
+  newsletterJid: process.env.NEWSLETTER_JID || '',
+  commandMode: 'public',
+  maxStoreMessages: 20,
+  storeWriteInterval: 10000,
+  description: 'This is a bot for managing group commands and automating tasks.',
+  version: '3.0.8',
+  updateZipUrl: process.env.UPDATE_ZIP_URL || 'https://github.com/mruniquehacker/Knightbot-MD/archive/refs/heads/main.zip',
+  knightApiUrl: process.env.KNIGHT_API_URL || 'https://knightbotapi.stream',
+  knightApiKey: process.env.KNIGHT_API_KEY || '',
+  mediaApiUrl: process.env.MEDIA_API_URL || 'https://knightbotapi.stream',
+  mediaApiKey: process.env.MEDIA_API_KEY || '',
+  princeApiUrl: process.env.PRINCE_API_URL || 'https://api.princetechn.com',
+  princeApiKey: process.env.PRINCE_API_KEY || '',
+};
+
+module.exports = settings;
