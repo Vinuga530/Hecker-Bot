@@ -1,0 +1,8 @@
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Node.js dependencies and logs
+node_modules/
+npm-debug.log*
